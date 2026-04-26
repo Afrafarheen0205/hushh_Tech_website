@@ -53,6 +53,19 @@ npm ci
 npm run test
 npm run security:gitleaks
 ```
+## Local Development Setup
+
+Install dependencies before running the project:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
 
 See:
 
